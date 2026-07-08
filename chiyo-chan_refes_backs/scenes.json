@@ -1,0 +1,16 @@
+[
+  {
+    "scene_id": "SC01",
+    "description": "Chiyo standing still, absorbing the neon light",
+    "environment": "futuristic room with graffiti-covered walls",
+    "emotion": "quiet contemplation",
+    "action_level": "minimal"
+  },
+  {
+    "scene_id": "SC02",
+    "description": "Chiyo looking slightly to the side",
+    "environment": "same room",
+    "emotion": "soft curiosity",
+    "action_level": "micro movement"
+  }
+]

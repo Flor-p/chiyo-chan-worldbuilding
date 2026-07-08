@@ -1,0 +1,52 @@
+WORKFLOW-
+Freepik (storyboard + estructura)
+→ MidJourney (personaje / keyframes)
+→ Luma (acting + movimiento orgánico)
+→ Runway (planos clave / cámara)
+→ Premiere (lenguaje final)
+
+
+
+
+
+3d render of a cute cyberpunk woman in a white latex suit with teal and pink neon cat-like features, covered in colorful tattoos, standing inside a futuristic room with graffiti-covered walls, hyper-realistic in style. --ar 16:9
+
+# CHIYO-CHAN – Postproducción
+
+- Cortes suaves
+- Ritmo lento
+- Música lo-fi / japanese city pop / ambient
+- Evitar transiciones llamativas
+- Priorizar atmósfera sobre acción
+- Color grading suave, sin contraste duro
+
+
+
+@chiyo-chan 3D render of a cute cyberpunk woman in a white latex suit with teal and pink neon cat-like features, covered in colorful tattoos, inside a small Tokyo ice cream shop, choosing an ice cream
+
+
+@chiyo-chan 3d render of a cute cyberpunk woman in a white latex suit with teal and pink neon cat-like features, covered in colorful tattoos, standing inside a futuristic room with graffiti-covered walls, hyper-realistic in style.
+
+Supermarket shelf front view, straight-on perspective, frozen food section with ice cream, frozen meals, dumplings, pizza, and frozen vegetables, neatly stacked colorful packages inside glass-door freezers, frosty textures and subtle condensation, pink and blue pastel shelves, cool white fluorescent lighting, clean and crisp atmosphere, 3D cartoon render style like the uploaded reference image, vibrant colors, NO people, NO shopping cart
+
+
+a realistic 4K mockup of a pastel pink cookie shop counter, soft and bright lighting, clean and minimal interior, cookie display case with assorted cookies, smooth pink surfaces, subtle highlights and shadows, modern and dreamy atmosphere, ideal for branding or packaging mockups, editorial photography style
+
+counter at a candy store with a menu behind the counter, colorful, kid friendly hyper realistic
+--ar 2:1 
+
+isometric 3D miniature diorama of a cute arcade machine area, colorful UFO catcher machines lined up, plush toys inside, bright neon signs, playful atmosphere, cartoon illustration style, pastel colors, vibrant lighting, detailed interior, japanese vibes --chaos 5 
+--ar 16:9 
+
+
+
+isometric 3D miniature diorama of a grocery store snack aisle, clean modern shelves on the right, open walkway on the left as negative space for text, high detail but simplified forms, premium toy-like realism (not cartoon), soft studio lighting, crisp focus, generic packaging without any logos or readable text, no signage, no price tags, 16:9
+
+--chaos 5 
+--ar 16:9 
+--raw 
+--stylize 200 
+
+
+
+

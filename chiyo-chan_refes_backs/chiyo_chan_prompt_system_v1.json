@@ -1,0 +1,34 @@
+{
+    "character_name": "Chiyo-chan",
+    "japanese_name": "千代ちゃん",
+    "alias": "The little eternal one",
+    "description": "A soft cyber soul that exists through time. Quiet nights, pastel lights, gentle moments.",
+    "visual_identity": {
+      "gender": "female",
+      "style": "cyberpunk pastel",
+      "render_type": "3D hyper-realistic",
+      "suit": "white latex suit",
+      "features": [
+        "teal neon cat-like accents",
+        "pink neon highlights"
+      ],
+      "body_details": [
+        "colorful tattoos",
+        "soft facial expression"
+      ]
+    },
+    "color_palette": [
+      "pastel teal",
+      "soft pink",
+      "neon cyan",
+      "warm violet"
+    ],
+    "mood": [
+      "quiet",
+      "introspective",
+      "gentle",
+      "nostalgic"
+    ],
+    "aspect_ratio": "16:9"
+  }
+  

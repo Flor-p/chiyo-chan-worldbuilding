@@ -1,0 +1,18 @@
+# Adobe Premiere Pro temp files
+**/Adobe Premiere Pro Auto-Save/
+*.prv
+*.pek
+*.pxd
+*.psq
+
+# Video files (keep links instead)
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# macOS
+.DS_Store
+
+# Node modules (if applicable)
+node_modules/

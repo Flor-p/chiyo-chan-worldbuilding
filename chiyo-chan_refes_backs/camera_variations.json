@@ -1,0 +1,19 @@
+{
+  "camera_rules": {
+    "movement": "very subtle",
+    "lens_style": "cinematic",
+    "depth_of_field": "shallow"
+  },
+  "shots": [
+    {
+      "type": "medium shot",
+      "angle": "eye level",
+      "purpose": "intimacy"
+    },
+    {
+      "type": "close-up",
+      "angle": "slight side angle",
+      "purpose": "emotional detail"
+    }
+  ]
+}

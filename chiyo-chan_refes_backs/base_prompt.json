@@ -1,0 +1,22 @@
+{
+  "engine": "midjourney_v7",
+  "prompt_template": "3D hyper-realistic render of {character}, in a {environment}, soft cinematic lighting, pastel cyberpunk color palette, calm and introspective mood",
+  "character_reference": "Chiyo-chan",
+  "style_rules": [
+    "clean composition",
+    "no exaggerated expressions",
+    "soft neon glow",
+    "cinematic depth of field"
+  ],
+  "forbidden": [
+    "aggressive poses",
+    "chaotic lighting",
+    "extra characters",
+    "logos or text"
+  ],
+  "parameters": {
+    "aspect_ratio": "16:9",
+    "stylize": "medium",
+    "chaos": "low"
+  }
+}
